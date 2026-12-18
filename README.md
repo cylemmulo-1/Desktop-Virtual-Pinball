@@ -40,6 +40,7 @@ A dark arcade-style frontend for Visual Pinball X tables.
 - 🎮 Multi-select with bulk move to category or bulk remove
 - 🏅 Scores-to-beat strip at the top (6 manual entries)
 - 🔤 Adjustable font size in Settings
+- ⭐⭐⭐⭐NEW! Added the ability to add Future Pinball tables. In settings: change set the fploader.exe location in your bam folder, set your folder for tables, as well as (optional) set the locadtion of the dmdext_fp.bat (inside the fpinball main folder) and then on tables select a checkbox to start the dmd script.
 
 ## Data Location
 
